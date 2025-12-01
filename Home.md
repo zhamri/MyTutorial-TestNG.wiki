@@ -1,3 +1,15 @@
+## Important Topics
+1. What is TestNG
+1. Key annotations
+1. How to create a test class
+1. How to run data-driven testing
+1. Parallel testing
+1. Assertions
+1. Difference TestNG vs JUnit
+1. TestNG XML suite structure
+1. How to integrate TestNG with Maven
+1. How to generate reports
+
 ## Purpose of TestNG
 TestNG is a testing framework for Java built to cover:
 1. Unit Testing
